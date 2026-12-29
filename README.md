@@ -6,6 +6,13 @@ campfire when idle. MC Static, a one-eyed TV, hosts.
 
 ![The cast](images/cast.svg)
 
+## A real screenshot
+
+![Prime Time Dungeon running in Herdr, with four demo agents on the studio floor](images/screenshot.png)
+
+The layout running in Herdr: Claude Code questing, Codex needing you, and OpenCode and Antigravity in their own tabs.
+The agents and their work are made-up demo data.
+
 ## The cast
 
 | Agent | Character | Role |
